@@ -29,7 +29,7 @@ Health is for Level 1. Every level after that adds 32% of the starting health.
 
 **More ways to get a coin on Normal:** every 18th kill drops an SKR, and the last enemy of every fourth wave carries one. **On Hard and Nerf** only the Airdrop drops anything, and there is just one a level.
 
-Some [routes](Perks-and-Routes.md) change this in every mode. AIRDROP SEASON makes one kill in ten spill a random coin. On WHALE WATERS every gunship drops a SOL, or an SKR if your gun is already full.
+Some [routes](Perks-and-Routes.md) change this in every mode. AIRDROP SEASON makes one kill in ten spill a random coin. On WHALE WATERS every gunship drops a SOL until your gun is at level 4. After that it is an SKR, though on Normal every second gunship still brings a SOL.
 
 ### Health, level by level
 

@@ -40,7 +40,7 @@ On Hard and Nerf the waves drop nothing at all, no boss carries a USDC, and ther
 | A quiet day on [Level 2](Levels.md) | An SKR floats in after a couple of seconds, then another every 3.8 seconds until the day turns |
 | **Airdrop** perk | One coin every 15 seconds |
 | **Airdrop Season** route | 1 kill in 10 drops a coin (mini-bosses and bosses not counted) |
-| **Whale Waters** route | Every gunship leaves a coin, nearly always SOL. Once your gun is at level 4 it is SKR instead |
+| **Whale Waters** route | Every gunship drops a SOL until your gun is at level 4. After that it is an SKR, though on Normal every second gunship still brings a SOL |
 
 The Airdrop perk and the Airdrop Season route pick at random: 40% SKR, and 20% each for SOL, USDC and GEOD.
 

@@ -162,7 +162,7 @@ The points are before your chain. There is more on telling coins apart in [Coins
 |---|---|
 | 0 s | Every enemy shot on the field disappears. A big zero of grey shots appears round you: 17 of them, 18 when it is below half health, 11 units away |
 | 1 s | It closes in at speed 6.5 (7.15 on Hard) |
-| 2.7 s | It closes in the middle, and its shots fly on for another 4 units (2.5 on Hard) |
+| 2.7 s (2.5 on Hard) | It closes in the middle, and its shots fly on for another 4 units |
 | 3.3 s | It is gone (3.1 on Hard) |
 
 One part of the zero is open: about a quarter of the circle, facing toward the middle of the field. The boss keeps shooting all the while.

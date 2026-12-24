@@ -77,7 +77,7 @@ When a boss falls you get two cards: one **steady**, one **risky**. Each is draw
 | **Busy Day** (steady) | MORE WAVES · KILLS ADD 30% MORE | Kills give 1.3 times the activity, and there are about 40% more waves to earn it from | About 40% more waves to survive |
 | **Airdrop Season** (steady) | COINS EVERYWHERE · TOUGH TURRETS | 1 kill in 10 drops a random coin, in every mode | Turrets have 60% more health and shoot 30% more often |
 | **Power User Route** (risky) | HEAVY FIRE · X2 SCORE | You score double | Enemies fire 30% faster, the mini-boss and the boss too, and there can be 12 more shots on the screen |
-| **Whale Waters** (risky) | GUNSHIPS · EVERY ONE DROPS SOL | Every gunship leaves a coin: SOL until your gun is at level 4, SKR after that. On Normal a few carry only an SKR | Every second wave is a gunship. Expect six or seven before the mini-boss instead of one or two |
+| **Whale Waters** (risky) | GUNSHIPS · EVERY ONE DROPS SOL | Every gunship drops a SOL until your gun is at level 4. After that it is an SKR, though on Normal every second gunship still brings a SOL | Every second wave is a gunship. Expect six or seven before the mini-boss instead of one or two |
 | **Quiet Stretch** (risky) | ACTIVITY DRAINS FASTER · X1.5 SCORE | You score 50% more | Drain × 1.2: 60 activity lasts 50 seconds |
 
 Routes multiply with everything else. Staking on a Steady Check-in level drains at 0.72 of the normal speed, so 60 activity lasts 83 seconds. Compounding on a Busy Day makes a gunship pay 6.8 activity instead of 4.
