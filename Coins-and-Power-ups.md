@@ -88,30 +88,39 @@ Eight quest rings float in during Level 5: CHECK IN, SWAP, STAKE, OPEN AN APP, S
 |---|---|---|
 | Ring size, from the middle to the edge | 3.6 units | 3.1 units |
 | Each ring pays | +1 activity and 500 points | +1 activity and 750 points |
-| All 8 caught | The token, a full ultimate and 5,000 points | The token, a full ultimate and 7,500 points |
-| 7 or fewer | No token | No token |
+| All 8 caught | The full token, a full ultimate and 5,000 points | The same, and 7,500 points |
+| 7 caught | A weaker token, a full ultimate and 2,500 points | The same, and 3,750 points |
+| 6 caught | The weakest token, a full ultimate and 1,000 points | The same, and 1,500 points |
+| 5 or fewer | No token | No token |
 
-You get it the moment you fly through the eighth ring, in the middle of the boss fight. If the boss falls before that, there is no token. Skipping the rings costs nothing.
+You get it the moment the eighth ring has come and gone, in the middle of the boss fight. If the boss falls before that, there is no token. Skipping the rings costs nothing.
 
 ### What it does aboard
 
-Your ultimate button shows the token instead of a word, and four sparks circle your ship. There is no extra button to learn: the next ultimate you use is the **Genesis** one, whatever ship you fly, and after that the button is your ship's own again. You keep the token until you use it, into the next level and the next season too. You can only carry one.
+Your ultimate button shows the token instead of a word, and four sparks circle your ship. There is no extra button to learn: the next ultimate you use is the **Genesis** one, whatever ship you fly, and after that the button is your ship's own again. You keep the token until you use it, into the next level and the next season too. You can only carry one, and a full one is never swapped for a weaker one.
 
 ![The Genesis Token on the ultimate button](img/genesis-ready.png)
 
 ### The attack
 
-The token flies out ahead of the ship for half a second, then bursts into rings that sweep the whole screen for 1.1 seconds.
+The token flies out ahead of the ship for half a second, then bursts into rings that sweep outward for 1.1 seconds. How strong it is depends on the rings you caught.
 
 ![The Genesis attack](img/genesis-burst.png)
 
-| | |
-|---|---|
-| Mini-bosses and bosses | **300** damage, more than twice the best ordinary ultimate |
-| Normal enemies | 60 damage each. That is enough for everything but a late gunship |
-| Enemy shots | All erased as the rings pass |
-| Your ship | Untouchable for the full 1.6 seconds |
-| You also get | A shield and **+5 activity**, the moment you press |
+| | All 8 rings | 7 rings | 6 rings |
+|---|---|---|---|
+| Mini-bosses and bosses | **300** damage, more than twice the best ordinary ultimate | 200 | 120 |
+| Normal enemies | 60 each. That is enough for everything but a late gunship | 40 each | 25 each |
+| How far the blast goes | The whole screen | 40 units | 30 units |
+| Enemy shots | All erased | Erased inside the blast | Erased inside the blast |
+| Your ship | Untouchable for the full 1.6 seconds | The same | The same |
+| You also get | A shield, **+5 activity** and the **Genesis Boost** | – | – |
+
+### The Genesis Boost
+
+![The Genesis Boost: gold ring, full guns](img/genesis-boost.png)
+
+Only for all eight rings. For **10 seconds** your guns fire as at level 4, whatever level they are, and about 40% faster. A gold ring circles your ship, the PWR blocks turn gold and a bar under your activity counts it down. The ring blinks for the last two seconds. A hit still costs you a gun level, but you only notice when the boost is over.
 
 It works once. It takes the place of your ship's own ultimate that time, so do not press it at a stray drone. The boss of Level 5 is right there.
 

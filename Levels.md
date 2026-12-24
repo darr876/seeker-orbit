@@ -209,7 +209,14 @@ A ring takes 3 to 7 seconds to reach you, so there is time to look and move. In 
 | Size, from the middle to the edge | 3.6 units | 3.1 units |
 | Each one pays | +1 activity, 500 points | +1 activity, 750 points |
 
-**What they are for.** Catch **all eight** and you have the **Genesis Token**, a full ultimate to spend it on, and 5,000 points (7,500 on Hard and Nerf), right there in the boss fight. Seven is not enough. Miss one and the game says so: "RING MISSED · NO GENESIS THIS SEASON". The rings after it still pay.
+**What they are for.** When the eighth has come and gone, the ones you caught become the **Genesis Token**, with a full ultimate to spend it on, right there in the boss fight:
+
+| Rings caught | You get |
+|---|---|
+| 8 | The full Genesis attack, with a shield, +5 activity and 10 seconds of boosted guns. And 5,000 points (7,500 on Hard and Nerf) |
+| 7 | A weaker attack with a smaller blast, and 2,500 points (3,750) |
+| 6 | Weaker still, and 1,000 points (1,500) |
+| 5 or fewer | No Genesis attack this season |
 
 The eight blocks under your activity keep count: white is caught, red is missed. What the attack does is in [Coins and Power-ups](Coins-and-Power-ups.md#the-genesis-token). Beat the boss before the last ring and there is no token, so if you have seven, give it time.
 

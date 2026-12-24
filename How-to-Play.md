@@ -104,7 +104,7 @@ A band of dots rolls through Level 4. **Stay on the wave.** It lights up behind 
 
 ## Quests: Level 5
 
-Eight quest rings float in, spread over the whole level: four before the mini-boss, one in the middle of that fight, two on the way to the boss, and the last one in the boss fight. **Each comes only once.** Fly through all eight and your ultimate turns into the **Genesis attack**, right when you need it. Seven is not enough. [When each ring comes](Levels.md#level-5--season-snapshot) · [what the attack does](Coins-and-Power-ups.md#the-genesis-token).
+Eight quest rings float in, spread over the whole level: four before the mini-boss, one in the middle of that fight, two on the way to the boss, and the last one in the boss fight. **Each comes only once.** Fly through all eight and your ultimate turns into the **Genesis attack**, right when you need it, with a shield and 10 seconds of boosted guns. Six or seven give you a weaker one without the extras. [When each ring comes](Levels.md#level-5--season-snapshot) · [what the attack does](Coins-and-Power-ups.md#the-genesis-token).
 
 You can ignore the wave and the rings. It costs you nothing.
 

@@ -241,9 +241,9 @@ Every other boss draws a shape to get out of. This is the one you must get **int
 
 ![The last quest ring, in the middle of the fight](img/last-ring.png)
 
-**The last ring.** The eighth [quest ring](Levels.md#level-5--season-snapshot), CHECK OUT, comes in this fight, about 17 seconds in. It sets out just after a snapshot, so you are never asked to be in the frame and in the ring at once. It comes only once. If you caught the other seven, this one turns your ultimate into the Genesis attack then and there.
+**The last ring.** The eighth [quest ring](Levels.md#level-5--season-snapshot), CHECK OUT, comes in this fight, about 17 seconds in. It sets out just after a snapshot, so you are never asked to be in the frame and in the ring at once. It comes only once. When it has come and gone, six rings or more turn your ultimate into the Genesis attack then and there.
 
-**What helps.** That **Genesis attack**. It takes 300 off in one go, more than a fifth of the boss, and clears the screen. If you cannot reach the frame in time, a ROLL, a BARRIER or a STAKE timed for the flash gets you through.
+**What helps.** That **Genesis attack**. With all eight rings it takes 300 off in one go, more than a fifth of the boss, clears the screen and boosts your guns for 10 seconds. With seven it takes 200, with six 120. If you cannot reach the frame in time, a ROLL, a BARRIER or a STAKE timed for the flash gets you through.
 
 **On the card when it falls:** "LEVEL 5 REACHED · SEASON SNAPSHOT", and under it "GUARDED THE SEASON SNAPSHOT".
 
@@ -268,7 +268,7 @@ Then, in this order: the coins the boss drops fly to your ship so none are misse
 
 | Ultimate | Ship | Damage to a boss |
 |---|---|---|
-| Genesis | Any, with the token aboard | 300 |
+| Genesis | Any, with the token aboard | 300 with all eight rings, 200 with seven, 120 with six |
 | DAWN | Luminary | 140 |
 | RAIL | Prospector | 77, if you stay in its lane |
 | WAVE | Vanguard | 70, but it only reaches 34 units, so fly forward first |
