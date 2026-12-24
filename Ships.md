@@ -24,11 +24,29 @@ All five fire on their own. Each has its own gun, one **special** (the button th
 ### Reading the numbers
 
 - **Units.** The screen is about 34 units tall, and about 81 units wide on a Seeker.
-- **Damage.** For scale, on Level 1 in Normal: a drone has 1 health, a gunship 30 and the boss 520.
+- **Damage.** For scale, on Level 1 in Normal: a drone has 1 health, a gunship 30 and the boss 442.
 - **Damage a second** counts every shot landing, at a steady 60 frames a second. If the frame rate wobbles, the real figure can be a few percent off.
 - **Gun level** is the four PWR blocks at the bottom left. A SOL coin adds one, a hit takes one away. Every run starts at level 1.
 - **Range.** Every ship's shots fade after 72 units. That is most of the screen.
 - **After a hit** your activity also drains 2.2 times as fast for 2 seconds. That is about 2.4 more points on top of the cost in the table, whatever you fly.
+
+### Ranks and paint
+
+![The five ships, each in its everyday colours and in its Genesis paint](img/ranks.png)
+
+Every ship has a rank, from one star for the Scout to five for the Sovereign. You see the stars beside its name on the title screen.
+
+If you connect a wallet that holds a **Seeker Genesis Token**, all your ships change into their Genesis paint, on the title screen and in the game, and their stars light up:
+
+| Rank | Ship | Everyday | Genesis paint |
+|---|---|---|---|
+| ★ | Scout | White and red | Green, purple wing tips |
+| ★★ | Prospector | White and gold | Blue, icy wing tips |
+| ★★★ | Vanguard | Pale teal | Purple, green wing tips |
+| ★★★★ | Luminary | Cream and green | Gold, white wing tips |
+| ★★★★★ | Sovereign | Cream and purple | Black, gold wing tips |
+
+It is only paint. It opens no ship and changes no damage, no activity and no score.
 
 ### Charging the ultimate
 

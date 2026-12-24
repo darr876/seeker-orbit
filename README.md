@@ -4,6 +4,8 @@
 
 A pixel-art space shooter for the Solana Seeker. Your 30-day activity is your life bar, one run is one season, and the snapshot is waiting at the top.
 
+**Read it on the website: https://seekerorbit.github.io/guide/**
+
 ![The title screen](img/title.png)
 
 Five ships to earn. Five levels, five planets, five mini-bosses and five bosses. No ads, nothing for sale, and it plays without a connection.

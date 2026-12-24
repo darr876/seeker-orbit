@@ -126,7 +126,7 @@ It works once. It takes the place of your ship's own ultimate that time, so do n
 
 ### It cannot be bought
 
-The only way to get this token is to fly through the rings. If you connect a wallet that holds a real Seeker Genesis Token, your ship wears a different paint job. That is all it does: it never puts the token aboard, and it never changes damage, activity or score.
+The only way to get this token is to fly through the rings. If you connect a wallet that holds a real Seeker Genesis Token, your ships wear their [Genesis paint](Ships.md#ranks-and-paint). That is all it does: it never puts the token aboard, and it never changes damage, activity or score.
 
 ## Tips
 

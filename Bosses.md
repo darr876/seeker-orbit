@@ -8,7 +8,7 @@ One boss guards the end of every level. None of them is a person, a company or a
 
 | Level | Boss | What it stands for | Health | Special attack | Theme music |
 |---|---|---|---|---|---|
-| 1 | [The Sybil Swarm](#the-sybil-swarm) | Crowds of copied accounts | 520 | Copy Volley | HUNDRED COPIES |
+| 1 | [The Sybil Swarm](#the-sybil-swarm) | Crowds of copied accounts | 442 (Hard and Nerf: 520) | Copy Volley | HUNDRED COPIES |
 | 2 | [The Spam Lord](#the-spam-lord) | Fake airdrops and spoofed coins | 728 | Pop-ups, and the Coin Dump | SPAM FOLDER |
 | 3 | [The Empty Day](#the-empty-day) | The day you missed | 936 | Zero Day | STREAK ZERO |
 | 4 | [The Nerf](#the-nerf) | Rules that change overnight | 1,144 | Red Candles | RED CANDLES |
@@ -55,7 +55,7 @@ Seconds between volleys and shot speed are Normal / Hard.
 
 ![The Sybil Swarm](img/boss-1.png)
 
-**Level 1 · 520 health.** A purple hub inside a gold ring, with six pods turning round it and a mint glow in the middle.
+**Level 1 · 442 health on Normal, 520 on Hard and Nerf.** A purple hub inside a gold ring, with six pods turning round it and a mint glow in the middle.
 
 **What it stands for.** A sybil is one person pretending to be a crowd. This one runs copies that all do the same little tasks, until nobody can tell your honest day from a fake one.
 

@@ -161,7 +161,7 @@ Android's back gesture does one step at a time: it opens the menu in a run, clos
 
 If you leave the app in the middle of a run, it pauses and waits for a tap. A pause can last as long as you like. The run itself is not saved, so it is gone if the app is closed. Your ships and best scores are safe.
 
-**PILOT** is for connecting a wallet, if you want to. You then fly under your .skr name, and a wallet that holds a Seeker Genesis Token gives your ship a different paint job. That is all it does. The game plays exactly the same without one, and it needs no connection to play.
+**PILOT** is for connecting a wallet, if you want to. You then fly under your .skr name, and a wallet that holds a Seeker Genesis Token gives every ship its own [Genesis paint](Ships.md#ranks-and-paint). That is all it does. The game plays exactly the same without one, and it needs no connection to play.
 
 ## Is anything for sale?
 

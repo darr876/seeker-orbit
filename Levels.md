@@ -254,7 +254,7 @@ There is no last level. Beat the Gatekeeper, open the next [ship](Ships.md), and
 | How often enemies shoot, Normal | × 1 | × 1.48 | × 1.26 | × 1.78 | × 1.46 | × 1.97 |
 | How often enemies shoot, Hard | × 1.15 | × 1.7 | × 1.36 | × 1.91 | × 1.56 | × 2.12 |
 | Mini-boss health | 170 | 381 | 209 | 435 | 247 | 488 |
-| Boss health | 520 | 1,352 | 676 | 1,509 | 832 | 1,664 |
+| Boss health | 520 (442 on Normal) | 1,352 | 676 | 1,509 | 832 | 1,664 |
 
 Measured against its Level 1 health, an ordinary enemy gains 48% with every season, a boss 30% and a mini-boss 23%. From Season 2 the waves come every 2.9 seconds on Normal and every 2.6 on Hard and Nerf, on every level.
 

@@ -24,7 +24,7 @@ Normal and Hard are open from the start. Pick a mode on the title screen, or in 
 | **Time between waves** | 4.6 s on Level 1, down to 3.2 s on Level 5 | A fifth shorter: 3.7 s down to 2.6 s | As Hard |
 | **Wave size** | 5 to 7 drones, 3 darts or sniper bots, or 1 gunship | 2 more drones, 1 more dart or sniper bot, and 2 drones with every gunship | As Hard |
 | **Enemy health** | Standard | 25% more, rounded up. A drone takes 2 damage instead of 1 | As Hard |
-| **Mini-boss and boss health** | Standard | The same as Normal | The same as Normal |
+| **Mini-boss and boss health** | Standard, but the very first boss has 15% less | Standard | Standard |
 | **Enemies fire** | Standard | 15% faster, and their shots fly 10% faster | As Hard |
 | **A drone takes the shot when it can** | 35% of the time | 55% of the time | 55% of the time |
 | **Shots on the screen at once** | Up to 36 | Up to 52 | Up to 52 |
