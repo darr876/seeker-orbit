@@ -152,7 +152,7 @@ Opening the menu pauses the run.
 | **MODE** | Normal, Hard or Nerf. In the middle of a run it counts from the next one |
 | **RESTART RUN** | Starts over. It asks for a second tap, so a slip will not end your run |
 | **QUIT TO TITLE** | Back to the title, also with a second tap |
-| **DONATE** | Only on the title screen. See below |
+| **SEND A TIP** | Only on the title screen. See below |
 | **CLOSE** | Back to the game |
 
 Both volumes start at 7. Moving either one also switches the sound back on.
@@ -173,7 +173,7 @@ A level takes two to three minutes, and a whole season about 14. Every Level 5 b
 
 No. Every ship, every mode, every perk and every coin is earned by playing.
 
-Donations are optional. They unlock nothing: no ships, no power, no score. If you would like to give something, DONATE is in the menu on the title screen, never in the middle of a run. You choose the amount, and you approve it in your own wallet.
+Tips are optional. They unlock nothing: no ships, no power, no score. If you would like to give something, SEND A TIP is in the menu on the title screen, never in the middle of a run. Pick SOL, SKR or USDC and type an amount: your own wallet opens with it filled in, and you check it and send it there. You can also copy the address, or scan its QR code with another phone.
 
 ## Tips for your first runs
 
