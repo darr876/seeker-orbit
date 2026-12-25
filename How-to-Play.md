@@ -54,6 +54,8 @@ The number turns amber below 15 and flashes red below 8. The small chart under y
 | Check-in, on Level 4 | 3 (2 on Hard and Nerf) | 200 |
 | Quest ring, on Level 5 | 1 | 500 |
 
+**You cannot pile it up for ever.** Once you have more than 100 activity on Normal, kills and check-ins pay half. On Hard and Nerf it is 40%, above 70. Coins always pay in full.
+
 - **After a boss** you are topped back up to 60 (70 on Hard and Nerf) if you have less. If you have more, you keep it.
 - **On Hard and Nerf** kills and check-ins pay only 40% while you hold more than 70. You cannot save up your way out of trouble.
 - The Sovereign earns 15% more from every kill.
@@ -162,6 +164,10 @@ Android's back gesture does one step at a time: it opens the menu in a run, clos
 If you leave the app in the middle of a run, it pauses and waits for a tap. A pause can last as long as you like. The run itself is not saved, so it is gone if the app is closed. Your ships and best scores are safe.
 
 **PILOT** is for connecting a wallet, if you want to. You then fly under your .skr name, and a wallet that holds a Seeker Genesis Token gives every ship its own [Genesis paint](Ships.md#ranks-and-paint). That is all it does. The game plays exactly the same without one, and it needs no connection to play.
+
+## How long does it take?
+
+A level takes two to three minutes, and a whole season about 14. Every Level 5 boss you beat opens the next ship, also when you keep flying into Season 2 and 3 in the same run. The last ship needs a win on Hard. A perfect pilot could open all five in about an hour. Most of us will need a good deal longer.
 
 ## Is anything for sale?
 
