@@ -161,6 +161,8 @@ Android's back gesture does one step at a time: it opens the menu in a run, clos
 
 If you leave the app in the middle of a run, it pauses and waits for a tap. A pause can last as long as you like. The run itself is not saved, so it is gone if the app is closed. Your ships and best scores are safe.
 
+**Deleted the game, or got a new phone?** If backup is switched on in your phone's settings, Android saves your ships, best scores and settings about once a day, and puts them back when you install the game again. An update never touches them, and nothing runs out if you take a break. You only have to connect your wallet again.
+
 **PILOT** is for connecting a wallet, if you want to. You then fly under your .skr name, and a wallet that holds a Seeker Genesis Token gives every ship its own [Genesis paint](Ships.md#ranks-and-paint). That is all it does. The game plays exactly the same without one, and it needs no connection to play.
 
 ## How long does it take?
