@@ -18,7 +18,7 @@ Normal and Hard are open from the start. Pick a mode on the title screen, or in 
 | **Activity drains** | 1 a second | 1 a second | 1 a second |
 | **A hit costs** (standard armour) | 5 | 6 | 6 |
 | **An SKR coin gives** | 4 | 3 | 3 |
-| **Kills once you have plenty of activity** | Above 100, pay half | Above 70, pay 40% | Above 70, pay 40% |
+| **Kills above 70 activity** | Pay in full | Pay 40% | Pay 40% |
 | **Coins from ordinary waves** | Yes | None | None |
 | **Coins from a boss** | GEOD, USDC, SKR | SOL, GEOD, SKR | SOL, GEOD, SKR |
 | **Time between waves** | 4.6 s on Level 1, down to 3.2 s on Level 5 | A fifth shorter: 3.7 s down to 2.6 s | As Hard |
@@ -33,7 +33,7 @@ Normal and Hard are open from the start. Pick a mode on the title screen, or in 
 | **Perks to pick from** | 3 | 3 | 2 |
 | **Live patches** | No | No | **Yes** |
 | **The wave on Level 4: how far from its middle still counts** | 2.6 units | 2.1 units | 2.1 units |
-| **A check-in on it pays** | 3 (1.5 above 100 activity) | 2 (0.8 above 70 activity) | As Hard |
+| **A check-in on it pays** | 3 | 2 (0.8 above 70 activity) | As Hard |
 | **Quest rings on Level 5: from the middle to the edge** | 3.6 units | 3.1 units | As Hard |
 
 A few boss attacks ignore the limit on shots, so that a ring is always a full ring. The Power User Route raises the limit by 12.

@@ -54,8 +54,6 @@ The number turns amber below 15 and flashes red below 8. The small chart under y
 | Check-in, on Level 4 | 3 (2 on Hard and Nerf) | 200 |
 | Quest ring, on Level 5 | 1 | 500 |
 
-**You cannot pile it up for ever.** Once you have more than 100 activity on Normal, kills and check-ins pay half. On Hard and Nerf it is 40%, above 70. Coins always pay in full.
-
 - **After a boss** you are topped back up to 60 (70 on Hard and Nerf) if you have less. If you have more, you keep it.
 - **On Hard and Nerf** kills and check-ins pay only 40% while you hold more than 70. You cannot save up your way out of trouble.
 - The Sovereign earns 15% more from every kill.
