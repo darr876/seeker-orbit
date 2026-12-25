@@ -173,7 +173,7 @@ A level takes two to three minutes, and a whole season about 14. Every Level 5 b
 
 No. Every ship, every mode, every perk and every coin is earned by playing.
 
-Tips are optional. They unlock nothing: no ships, no power, no score. If you would like to give something, SEND A TIP is in the menu on the title screen, never in the middle of a run. Pick SOL, SKR or USDC and type an amount: your own wallet opens with it filled in, and you check it and send it there. You can also copy the address, or scan its QR code with another phone.
+Tips are optional. They unlock nothing: no ships, no power, no score. If you would like to give something, SEND A TIP is in the menu on the title screen, never in the middle of a run. Pick SOL, SKR or USDC and type an amount: your own wallet opens with it filled in, and you check it and send it there. You can also copy the address, or scan the QR code with another phone: it opens a wallet there with the same coin and amount filled in.
 
 ## Tips for your first runs
 
